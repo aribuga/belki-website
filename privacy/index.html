@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — belki</title>
+  <meta name="description" content="How belki handles local task data and optional read-only Google Calendar data.">
+  <link rel="canonical" href="https://belki.aribuga.com/privacy/">
+  <meta property="og:title" content="Privacy Policy — belki">
+  <meta property="og:description" content="How belki handles local task data and optional read-only Google Calendar data.">
+  <meta property="og:url" content="https://belki.aribuga.com/privacy/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="/" aria-label="belki home"><img src="/assets/belki-mark.svg" width="28" height="28" alt=""><span>belki</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle hidden><span class="nav-toggle-label">Menu</span><span class="nav-toggle-lines" aria-hidden="true"></span></button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-nav>
+        <a href="/#features">Features</a>
+        <a href="/#google-calendar">Google Calendar</a>
+        <a href="/privacy/" aria-current="page">Privacy</a>
+        <a href="/support/">Support</a>
+        <a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-hero section-shell">
+      <p class="eyebrow">Legal information</p>
+      <h1>Privacy Policy</h1>
+      <p>This policy explains what stays in your vault, what the optional Google Calendar integration accesses, and where that information is stored.</p>
+      <span class="last-updated">Last updated: July 14, 2026</span>
+    </header>
+
+    <div class="legal-layout section-shell">
+      <nav class="table-of-contents" aria-label="Privacy policy contents">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#overview">1. Overview</a></li>
+          <li><a href="#task-data">2. Task data</a></li>
+          <li><a href="#calendar-integration">3. Google Calendar</a></li>
+          <li><a href="#google-scopes">4. Google Calendar scopes</a></li>
+          <li><a href="#data-not-requested">5. Data not intentionally requested</a></li>
+          <li><a href="#storage">6. Storage</a></li>
+          <li><a href="#use-of-google-data">7. Use of Google data</a></li>
+          <li><a href="#sharing">8. Sharing</a></li>
+          <li><a href="#retention">9. Retention and deletion</a></li>
+          <li><a href="#security">10. Security</a></li>
+          <li><a href="#google-disclosure">11. Google API Services disclosure</a></li>
+          <li><a href="#children">12. Children’s privacy</a></li>
+          <li><a href="#changes">13. Changes to this policy</a></li>
+          <li><a href="#contact">14. Contact</a></li>
+        </ol>
+      </nav>
+
+      <article class="legal-content">
+        <section id="overview">
+          <h2>1. Overview</h2>
+          <p>belki is an open-source task manager built as an Obsidian plugin. Its core task functionality is local-first: belki reads and writes task data inside the Obsidian vault you choose to use.</p>
+          <p>This website is an informational site. It does not provide user accounts and does not receive task files, Google OAuth tokens, or Google Calendar event data.</p>
+        </section>
+
+        <section id="task-data">
+          <h2>2. Task data</h2>
+          <p>belki task data is stored as Markdown files inside a configurable data folder in your Obsidian vault. belki does not operate a server that receives or stores those task files.</p>
+          <p>You may independently choose to synchronize your vault with a service such as Obsidian Sync, iCloud, Dropbox, or Git. Those services operate under their own terms and privacy practices. belki does not control or take responsibility for a sync provider you choose.</p>
+        </section>
+
+        <section id="calendar-integration">
+          <h2>3. Optional Google Calendar integration</h2>
+          <p>If you enable the optional Google Calendar integration, belki requests read-only access to:</p>
+          <ul>
+            <li>the list of calendars available to the connected Google account; and</li>
+            <li>events from calendars you select, as needed to show them in belki.</li>
+          </ul>
+          <p>For that display, belki uses the following event information:</p>
+          <ul>
+            <li>event title;</li>
+            <li>start date and time;</li>
+            <li>end date and time;</li>
+            <li>all-day status;</li>
+            <li>source calendar name and color;</li>
+            <li>the Google Calendar event link;</li>
+            <li>event and calendar identifiers required for the integration to operate; and</li>
+            <li>the connected account email, only when Google returns it and belki needs it to show connection status.</li>
+          </ul>
+          <p>The integration is optional and read-only. Calendar events appear above belki task rows in existing Today and Upcoming date sections. They are not converted into belki tasks.</p>
+        </section>
+
+        <section id="google-scopes">
+          <h2>4. Google Calendar scopes</h2>
+          <p>belki requests these two Google OAuth scopes:</p>
+          <div class="scope-list">
+            <div class="scope-item">
+              <code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code>
+              <p>Used to read the calendars available to the connected account so you can choose which calendars are visible in belki.</p>
+            </div>
+            <div class="scope-item">
+              <code>https://www.googleapis.com/auth/calendar.events.readonly</code>
+              <p>Used to read selected calendar events and display them inside the Today and Upcoming views.</p>
+            </div>
+          </div>
+          <p>Neither scope gives belki permission to create, modify, complete, or delete Google Calendar events.</p>
+        </section>
+
+        <section id="data-not-requested">
+          <h2>5. Data not intentionally requested</h2>
+          <p>belki does not intentionally request, use, retain, or display:</p>
+          <ul>
+            <li>event descriptions;</li>
+            <li>attendee lists or guest email addresses;</li>
+            <li>event attachments;</li>
+            <li>conferencing information;</li>
+            <li>Google Contacts;</li>
+            <li>Gmail data;</li>
+            <li>Google Drive files; or</li>
+            <li>write access to Google Calendar.</li>
+          </ul>
+          <p>Google APIs may technically include fields beyond those belki needs in an API response. belki limits its intentional use, retention, and display to the information described in this policy.</p>
+        </section>
+
+        <section id="storage">
+          <h2>6. Storage</h2>
+          <ul>
+            <li><strong>OAuth credentials</strong> are stored locally in Obsidian’s private plugin data.</li>
+            <li>OAuth credentials are not written into belki task Markdown files.</li>
+            <li><strong>Calendar events</strong> are cached temporarily in memory while the plugin is running.</li>
+            <li>Calendar events are not permanently copied into the vault or converted into belki tasks.</li>
+            <li>This website does not receive OAuth tokens or calendar event data.</li>
+          </ul>
+        </section>
+
+        <section id="use-of-google-data">
+          <h2>7. Use of Google data</h2>
+          <p>belki uses Google data only to:</p>
+          <ul>
+            <li>list the calendars available to the connected account;</li>
+            <li>let you choose which calendars are visible;</li>
+            <li>display read-only events inside Today and Upcoming; and</li>
+            <li>open the corresponding event in Google Calendar when you click it.</li>
+          </ul>
+          <p>belki does not use Google Calendar data for advertising, analytics, profiling, or training machine-learning models.</p>
+        </section>
+
+        <section id="sharing">
+          <h2>8. Sharing</h2>
+          <p>belki does not sell Google user data. When you enable the integration, the plugin communicates directly with Google APIs to request the read-only information described above. Google is the API provider and handles those requests under its own policies.</p>
+          <p>The website does not act as an intermediary for the plugin’s Google API requests.</p>
+        </section>
+
+        <section id="retention">
+          <h2>9. Retention and deletion</h2>
+          <p>OAuth credentials remain stored locally until you disconnect Google Calendar in belki or remove the plugin’s local data. In-memory event data is temporary and is not retained as a permanent event archive.</p>
+          <p>Disconnecting Google Calendar clears the credentials stored by belki. You can also revoke belki’s access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions page</a>.</p>
+        </section>
+
+        <section id="security">
+          <h2>10. Security</h2>
+          <p>The desktop authorization flow opens Google’s authorization page in your system browser and uses an authorization code with PKCE. No Google OAuth client secret is embedded as a security boundary in the distributed plugin.</p>
+          <p>belki is designed to limit access and local storage to what the integration needs. However, no software or storage method can be guaranteed to be completely secure. Keep Obsidian and your operating system up to date and protect access to your device and vault.</p>
+        </section>
+
+        <section id="google-disclosure">
+          <h2>11. Google API Services disclosure</h2>
+          <div class="policy-disclosure">
+            <p>belki’s use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+          </div>
+        </section>
+
+        <section id="children">
+          <h2>12. Children’s privacy</h2>
+          <p>belki is not specifically directed at children and does not knowingly operate an account-based data collection service for children. The core plugin does not require a belki account.</p>
+        </section>
+
+        <section id="changes">
+          <h2>13. Changes to this policy</h2>
+          <p>If belki’s data practices change, material updates will be published on this page and the “Last updated” date will be revised. Changes to the optional Google integration will be reflected here before new uses of Google user data are introduced.</p>
+        </section>
+
+        <section id="contact">
+          <h2>14. Contact</h2>
+          <p>For privacy questions, support requests, or concerns, open an issue in the public <a href="https://github.com/aribuga/obsidian-belki-tasks/issues" target="_blank" rel="noopener noreferrer">belki GitHub Issues</a> tracker. Please do not include OAuth tokens, private calendar information, or other sensitive data in a public issue.</p>
+          <!-- Add a verified support email address here when one is available. -->
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand"><a class="wordmark" href="/"><img src="/assets/belki-mark.svg" width="26" height="26" alt=""><span>belki</span></a><p>Open-source task management for Obsidian.</p></div>
+      <nav aria-label="Footer navigation"><a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/aribuga/obsidian-belki-tasks/releases" target="_blank" rel="noopener noreferrer">Releases</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/support/">Support</a></nav>
+    </div>
+    <div class="section-shell footer-meta"><p>© <span data-year>2026</span> belki. Open source under the MIT License.</p><p>belki is not affiliated with Google or Obsidian.</p></div>
+  </footer>
+</body>
+</html>

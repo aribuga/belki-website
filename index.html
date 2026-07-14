@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>belki — A calmer task manager for Obsidian</title>
+  <meta name="description" content="belki is an open-source, local-first task manager for Obsidian, with focused views and an optional read-only Google Calendar integration.">
+  <link rel="canonical" href="https://belki.aribuga.com/">
+  <meta property="og:title" content="belki — A calmer task manager for Obsidian">
+  <meta property="og:description" content="Local-first task management that keeps your tasks inside your Obsidian vault.">
+  <meta property="og:url" content="https://belki.aribuga.com/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "belki",
+      "applicationCategory": "ProductivityApplication",
+      "operatingSystem": "Obsidian",
+      "description": "An open-source, local-first task manager for Obsidian.",
+      "url": "https://belki.aribuga.com/",
+      "downloadUrl": "https://github.com/aribuga/obsidian-belki-tasks/releases/latest",
+      "softwareHelp": "https://belki.aribuga.com/support/",
+      "license": "https://github.com/aribuga/obsidian-belki-tasks/blob/main/LICENSE",
+      "codeRepository": "https://github.com/aribuga/obsidian-belki-tasks"
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="/" aria-label="belki home">
+        <img src="/assets/belki-mark.svg" width="28" height="28" alt="">
+        <span>belki</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle hidden>
+        <span class="nav-toggle-label">Menu</span>
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+      </button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-nav>
+        <a href="#features">Features</a>
+        <a href="#google-calendar">Google Calendar</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/support/">Support</a>
+        <a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open source · local-first</p>
+        <h1 id="hero-title">A calmer way to manage tasks in Obsidian.</h1>
+        <p class="hero-lede">belki keeps tasks inside your vault and brings them into focused views for Inbox, Today, Upcoming, Projects, Activity, and Completed—without asking you to leave Obsidian.</p>
+        <div class="button-row">
+          <a class="button button-primary" href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="https://github.com/aribuga/obsidian-belki-tasks/releases/latest" target="_blank" rel="noopener noreferrer">Download latest release</a>
+        </div>
+        <p class="microcopy">Free and open source.</p>
+      </div>
+
+      <div class="product-preview" role="img" aria-label="Decorative preview of belki showing a Google Calendar event above task rows in the Today view">
+        <div class="preview-window">
+          <div class="preview-topbar" aria-hidden="true">
+            <span class="preview-mark"><img src="/assets/belki-mark.svg" width="18" height="18" alt=""> belki</span>
+            <span class="window-dots"><i></i><i></i><i></i></span>
+          </div>
+          <div class="preview-layout" aria-hidden="true">
+            <aside class="preview-sidebar">
+              <div class="preview-nav-item"><span>⌂</span> Inbox <b>3</b></div>
+              <div class="preview-nav-item is-active"><span>✓</span> Today <b>4</b></div>
+              <div class="preview-nav-item"><span>○</span> Upcoming</div>
+              <div class="preview-nav-item"><span>◇</span> Projects</div>
+              <div class="preview-nav-item"><span>↗</span> Activity</div>
+              <div class="preview-sidebar-rule"></div>
+              <p>Projects</p>
+              <div class="preview-project"><i class="project-dot coral"></i> Personal</div>
+              <div class="preview-project"><i class="project-dot blue"></i> Studio</div>
+            </aside>
+            <div class="preview-main">
+              <div class="preview-heading">
+                <div><small>Tuesday</small><h2>Today <span>Jul 14</span></h2></div>
+                <button tabindex="-1">+ Add task</button>
+              </div>
+              <div class="calendar-strip">
+                <span class="calendar-bar"></span>
+                <span class="calendar-time">10:00</span>
+                <span><strong>Weekly planning</strong><small>Work calendar · 45 min</small></span>
+                <span class="external-arrow">↗</span>
+              </div>
+              <p class="preview-section-label">Tasks <span>4</span></p>
+              <div class="task-row">
+                <i class="task-circle p1"></i>
+                <span><strong>Review project notes</strong><small><b class="label coral-text">#focus</b> · Studio</small></span>
+                <time>10:30</time>
+              </div>
+              <div class="task-row">
+                <i class="task-circle"></i>
+                <span><strong>Send the draft</strong><small><b class="label blue-text">#writing</b> · Personal</small></span>
+                <time>13:00</time>
+              </div>
+              <div class="task-row">
+                <i class="task-circle p2"></i>
+                <span><strong>Prepare release notes</strong><small>↻ Weekly · Studio</small></span>
+                <time>16:00</time>
+              </div>
+              <div class="task-row task-row-muted">
+                <i class="task-circle"></i>
+                <span><strong>Plan tomorrow</strong><small>Personal</small></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="preview-caption">A decorative interface preview, built with HTML and CSS—not a product screenshot.</p>
+      </div>
+    </section>
+
+    <section class="section-shell section-block" id="features" aria-labelledby="features-title">
+      <div class="section-intro">
+        <p class="eyebrow">Made for the work itself</p>
+        <h2 id="features-title">Enough structure. Very little ceremony.</h2>
+        <p>belki turns local Markdown files into a focused task system while staying close to the way Obsidian already works.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">⌂</span>
+          <h3>Local-first task storage</h3>
+          <p>Tasks are plain Markdown files in a configurable folder inside your vault.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">◷</span>
+          <h3>Inbox, Today, and Upcoming</h3>
+          <p>See unsorted work, what needs attention now, and what is coming next.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">◇</span>
+          <h3>Projects and labels</h3>
+          <p>Organize tasks into projects and browse work with lightweight labels.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">↻</span>
+          <h3>Priorities and repeats</h3>
+          <p>Add due dates, deadlines, priority levels, and flexible repeating rules.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">↳</span>
+          <h3>Subtasks and attachments</h3>
+          <p>Break work down and keep supporting files alongside the task in your vault.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">▦</span>
+          <h3>Activity and history</h3>
+          <p>Review completed tasks, completion dates, and a compact activity view.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">＋</span>
+          <h3>Fast task capture</h3>
+          <p>Add tasks from the board, mobile composer, or the Obsidian command palette.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon" aria-hidden="true">⌘</span>
+          <h3>Obsidian-native workflow</h3>
+          <p>Work with wikilinks, Daily Notes, vault files, and familiar Obsidian commands.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="local-first section-block" aria-labelledby="local-title">
+      <div class="section-shell split-section">
+        <div>
+          <p class="eyebrow">Your vault remains the source of truth</p>
+          <h2 id="local-title">Local files, under your control.</h2>
+        </div>
+        <div class="prose-column">
+          <p>belki stores task data inside your Obsidian vault. There is no belki server receiving or hosting your task files, so you remain in control of where those files live and how they are synchronized.</p>
+          <div class="technical-note">
+            <span aria-hidden="true">i</span>
+            <p><strong>Technical note.</strong> Task data is written as Markdown in your configured belki data folder. Optional Google Calendar access is separate: events are read for display and are not written into task files.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell section-block calendar-section" id="google-calendar" aria-labelledby="calendar-title">
+      <div class="calendar-copy">
+        <p class="eyebrow">Optional integration</p>
+        <h2 id="calendar-title">See your day in context.</h2>
+        <p class="section-lede">Connect Google Calendar to place selected events inside the Today and Upcoming date sections—just above your belki task rows.</p>
+        <ul class="check-list">
+          <li><span aria-hidden="true">✓</span><span><strong>Read-only by design.</strong> belki does not create, edit, complete, or delete Google Calendar events.</span></li>
+          <li><span aria-hidden="true">✓</span><span><strong>Events stay events.</strong> They are not converted into belki tasks or written into task Markdown files.</span></li>
+          <li><span aria-hidden="true">✓</span><span><strong>You choose what appears.</strong> Select visible calendars, click an event to open it in Google Calendar, or disconnect from belki settings.</span></li>
+        </ul>
+        <div class="text-links">
+          <a href="/privacy/">How Google data is handled <span aria-hidden="true">→</span></a>
+          <a href="/support/">Calendar setup and support <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="calendar-diagram" aria-label="Calendar events are displayed above belki task rows">
+        <div class="diagram-date">
+          <span>Wed</span>
+          <strong>15</strong>
+        </div>
+        <div class="diagram-flow">
+          <p class="diagram-label">Google Calendar · read-only</p>
+          <div class="diagram-event">
+            <i></i>
+            <span><strong>Design review</strong><small>09:30–10:15 · Studio</small></span>
+            <b aria-hidden="true">↗</b>
+          </div>
+          <span class="diagram-divider"><em>belki tasks</em></span>
+          <div class="diagram-task"><i></i><span>Refine project outline</span><small>P2</small></div>
+          <div class="diagram-task"><i></i><span>Reply to feedback</span><small>#focus</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="open-source section-block" aria-labelledby="open-source-title">
+      <div class="section-shell open-source-inner">
+        <div>
+          <p class="eyebrow">Built in the open</p>
+          <h2 id="open-source-title">For the Obsidian community.</h2>
+          <p>belki is open-source software. Read the code, follow releases, report a bug, or suggest an improvement.</p>
+        </div>
+        <div class="resource-links">
+          <a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer"><span><strong>Repository</strong><small>Explore the source</small></span><b aria-hidden="true">↗</b></a>
+          <a href="https://github.com/aribuga/obsidian-belki-tasks/issues" target="_blank" rel="noopener noreferrer"><span><strong>Issues</strong><small>Report and discuss</small></span><b aria-hidden="true">↗</b></a>
+          <a href="https://github.com/aribuga/obsidian-belki-tasks/releases" target="_blank" rel="noopener noreferrer"><span><strong>Releases</strong><small>Download versions</small></span><b aria-hidden="true">↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid">
+      <div class="footer-brand">
+        <a class="wordmark" href="/"><img src="/assets/belki-mark.svg" width="26" height="26" alt=""><span>belki</span></a>
+        <p>Open-source task management for Obsidian.</p>
+      </div>
+      <nav aria-label="Footer navigation">
+        <a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/aribuga/obsidian-belki-tasks/releases" target="_blank" rel="noopener noreferrer">Releases</a>
+        <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Service</a>
+        <a href="/support/">Support</a>
+      </nav>
+    </div>
+    <div class="section-shell footer-meta">
+      <p>© <span data-year>2026</span> belki. Open source under the MIT License.</p>
+      <p>belki is not affiliated with Google or Obsidian.</p>
+    </div>
+  </footer>
+</body>
+</html>

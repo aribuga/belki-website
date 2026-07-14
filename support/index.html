@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — belki</title>
+  <meta name="description" content="Setup help, troubleshooting, releases, and public support resources for belki.">
+  <link rel="canonical" href="https://belki.aribuga.com/support/">
+  <meta property="og:title" content="Support — belki">
+  <meta property="og:description" content="Setup help, troubleshooting, releases, and public support resources for belki.">
+  <meta property="og:url" content="https://belki.aribuga.com/support/">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f7f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#171615" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="wordmark" href="/" aria-label="belki home"><img src="/assets/belki-mark.svg" width="28" height="28" alt=""><span>belki</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" data-nav-toggle hidden><span class="nav-toggle-label">Menu</span><span class="nav-toggle-lines" aria-hidden="true"></span></button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Primary navigation" data-nav><a href="/#features">Features</a><a href="/#google-calendar">Google Calendar</a><a href="/privacy/">Privacy</a><a href="/support/" aria-current="page">Support</a><a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <header class="page-hero section-shell">
+      <p class="eyebrow">Help and troubleshooting</p>
+      <h1>Support for belki.</h1>
+      <p>Start with the guides below. If a problem remains, share a clear report in GitHub Issues without including private vault or account information.</p>
+    </header>
+
+    <div class="support-layout section-shell">
+      <section class="support-intro-grid" aria-label="Support resources">
+        <a class="support-card" href="https://github.com/aribuga/obsidian-belki-tasks/issues" target="_blank" rel="noopener noreferrer">
+          <div><h2>GitHub Issues</h2><p>Report a bug, request a feature, or search existing discussions.</p></div><span aria-hidden="true">↗</span>
+        </a>
+        <a class="support-card" href="https://github.com/aribuga/obsidian-belki-tasks/releases" target="_blank" rel="noopener noreferrer">
+          <div><h2>Releases</h2><p>Download the latest version and read release notes.</p></div><span aria-hidden="true">↗</span>
+        </a>
+        <a class="support-card" href="https://github.com/aribuga/obsidian-belki-tasks/tree/main/docs" target="_blank" rel="noopener noreferrer">
+          <div><h2>Documentation</h2><p>Read setup and feature guides in the repository.</p></div><span aria-hidden="true">↗</span>
+        </a>
+      </section>
+
+      <div class="support-columns">
+        <aside class="setup-panel" aria-labelledby="calendar-setup-title">
+          <p class="eyebrow">Optional integration</p>
+          <h2 id="calendar-setup-title">Google Calendar setup</h2>
+          <ol>
+            <li>Open belki settings in the Obsidian desktop app.</li>
+            <li>Find the Google Calendar section and choose <strong>Connect</strong>.</li>
+            <li>Complete authorization in the system browser.</li>
+            <li>Return to Obsidian and choose which calendars should be visible.</li>
+            <li>Open Today or Upcoming to see read-only events above task rows.</li>
+          </ol>
+          <div class="legal-note"><p>The current Google Calendar MVP uses a desktop-only OAuth flow. Core belki task features can still be used without connecting Google Calendar.</p></div>
+          <p><a href="/privacy/">Read the Google data privacy details</a></p>
+        </aside>
+
+        <section class="troubleshooting" aria-labelledby="troubleshooting-title">
+          <p class="eyebrow">Common topics</p>
+          <h2 id="troubleshooting-title">Troubleshooting</h2>
+
+          <article class="topic" id="connect-unavailable">
+            <h3>Connect button is unavailable</h3>
+            <ol>
+              <li>Confirm that you are using the current desktop release of Obsidian and the latest belki release.</li>
+              <li>Open belki settings and check that the Google Calendar integration is available in your installed version.</li>
+              <li>Reload Obsidian after updating the plugin.</li>
+            </ol>
+            <p>If the option is still missing, check the release notes and open a GitHub issue with your belki, Obsidian, and operating-system versions.</p>
+          </article>
+
+          <article class="topic" id="desktop-only">
+            <h3>Google Calendar connection is desktop-only in the current MVP</h3>
+            <p>The current OAuth connection flow must be started from Obsidian on desktop. Do not expect the Connect button to complete authorization on mobile in this version. This limitation applies to Google Calendar authorization, not to all belki task features.</p>
+          </article>
+
+          <article class="topic" id="auth-incomplete">
+            <h3>Browser opens but authentication does not complete</h3>
+            <ol>
+              <li>Keep Obsidian open while completing the Google authorization page.</li>
+              <li>Finish the flow in the same browser window that belki opened.</li>
+              <li>Return to Obsidian and wait briefly for connection status to update.</li>
+              <li>If the browser shows an error or Obsidian does not update, cancel, restart Obsidian, and try once more.</li>
+            </ol>
+            <p>When reporting the problem, include the visible error text but never include the authorization code or tokens.</p>
+          </article>
+
+          <article class="topic" id="no-calendars">
+            <h3>No calendars appear</h3>
+            <ol>
+              <li>Confirm that the connection status shows the intended Google account.</li>
+              <li>Use the calendar refresh action in belki settings.</li>
+              <li>Check that the account has at least one calendar visible in Google Calendar.</li>
+              <li>Disconnect and reconnect only if a normal refresh does not restore the list.</li>
+            </ol>
+          </article>
+
+          <article class="topic" id="events-missing">
+            <h3>Events do not appear in Today or Upcoming</h3>
+            <ol>
+              <li>Make sure the source calendar is selected as visible in belki settings.</li>
+              <li>Check the event date, time zone, and whether it falls within the date section you are viewing.</li>
+              <li>Refresh calendar data, then reopen Today or Upcoming.</li>
+              <li>Open Google Calendar directly to confirm that the event still exists.</li>
+            </ol>
+            <p>Calendar events appear above task rows. They do not appear as belki tasks or in task Markdown files.</p>
+          </article>
+
+          <article class="topic" id="calendar-hidden">
+            <h3>A calendar is hidden</h3>
+            <p>Open belki settings, find the list of available calendars, and enable that calendar. Return to Today or Upcoming and refresh if the change is not immediately visible.</p>
+          </article>
+
+          <article class="topic" id="refresh-fails">
+            <h3>Refresh fails</h3>
+            <ol>
+              <li>Confirm that the device is online and Google Calendar is reachable in your browser.</li>
+              <li>Try the refresh action again after a short interval.</li>
+              <li>If the connection shows an authorization error, disconnect and reconnect the integration.</li>
+            </ol>
+            <p>A temporary Google API, network, or account problem may require waiting before trying again.</p>
+          </article>
+
+          <article class="topic" id="access-revoked">
+            <h3>Access was revoked</h3>
+            <p>If you removed belki from your Google Account permissions, the stored connection can no longer retrieve events. Disconnect Google Calendar in belki settings, then connect again if you want to restore read-only access.</p>
+          </article>
+
+          <article class="topic" id="disconnect">
+            <h3>Disconnecting Google Calendar</h3>
+            <ol>
+              <li>Open belki settings in Obsidian.</li>
+              <li>Find Google Calendar and choose <strong>Disconnect</strong>.</li>
+              <li>Confirm that the connection status is cleared.</li>
+              <li>Optionally revoke access from your <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account permissions page</a>.</li>
+            </ol>
+            <p>Disconnecting clears the OAuth credentials stored locally by belki. Your Google Calendar events are not deleted or changed.</p>
+          </article>
+
+          <article class="topic" id="markdown-files">
+            <h3>Calendar events are not copied into task Markdown files</h3>
+            <p>This is expected behavior. belki reads selected calendar events for display in memory. It does not convert them into tasks or permanently write event titles, times, or other event data into belki task Markdown files.</p>
+          </article>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="section-shell footer-grid"><div class="footer-brand"><a class="wordmark" href="/"><img src="/assets/belki-mark.svg" width="26" height="26" alt=""><span>belki</span></a><p>Open-source task management for Obsidian.</p></div><nav aria-label="Footer navigation"><a href="https://github.com/aribuga/obsidian-belki-tasks" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://github.com/aribuga/obsidian-belki-tasks/releases" target="_blank" rel="noopener noreferrer">Releases</a><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a><a href="/support/">Support</a></nav></div>
+    <div class="section-shell footer-meta"><p>© <span data-year>2026</span> belki. Open source under the MIT License.</p><p>belki is not affiliated with Google or Obsidian.</p></div>
+  </footer>
+</body>
+</html>
